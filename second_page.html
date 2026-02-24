@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ticket Booking</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-200 min-h-screen p-6">
+
+  <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-6">
+
+
+    <div class="space-y-6">
+<button class="bg-blue-500 w-16">
+    <a href="first_page.html" class="text-white">Back</a>
+</button>
+
+      <div class="bg-gray-300 rounded shadow">
+
+        <div class="bg-blue-700 text-white text-center py-2 font-semibold">
+          Choose Time
+        </div>
+
+        <div class="p-4 space-y-4 text-center">
+          <p class="text-sm">Enter time you want to stand up</p>
+
+          <input type="datetime-local"
+            class="w-full p-2 border rounded">
+
+          <button class="bg-blue-700 text-white px-6 py-2 rounded hover:bg-blue-800">
+           <a href=""> Submit</a>
+          </button>
+        </div>
+      </div>
+
+
+      <div class="bg-gray-300 rounded shadow">
+
+        <div class="bg-blue-700 text-white text-center py-2 font-semibold">
+          Choose Location
+        </div>
+
+        <div class="p-4 space-y-4 text-center">
+          <p class="text-sm">Enter Location where you want to go!</p>
+
+          <input type="text" placeholder="Enter location"
+            class="w-full p-2 border rounded">
+
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Rwanda_Map.png/320px-Rwanda_Map.png"
+            class="mx-auto w-48 rounded">
+
+          <button class="bg-blue-700 text-white px-6 py-2 rounded hover:bg-blue-800">
+           <a href=""> Submit</a>
+          </button>
+        </div>
+      </div>
+
+    </div>
+
+ 
+    <div class="md:col-span-2 bg-gray-300 rounded shadow p-6">
+
+      <div class="flex justify-between items-center mb-4">
+        <h2 class="font-semibold">Applied_Results of clients</h2>
+        <img src="https://i.pravatar.cc/40"
+          class="w-10 h-10 rounded-full"alt="profile_picture">
+      </div>
+
+ 
+      <div class="bg-white rounded-xl p-10 text-center text-gray-600 italic shadow-inner">
+        Delete submitted results if it contain error or click okay if its good !!!
+      </div>
+
+      <div class="flex justify-center gap-6 mt-6">
+        <button class="bg-blue-700 text-white px-8 py-2 rounded hover:bg-blue-800">
+         <a href=""> Delete</a>
+        </button>
+
+        <button class="bg-blue-700 text-white px-8 py-2 rounded hover:bg-blue-800">
+          <a href="">Ok</a>
+        </button>
+      </div>
+
+ 
+      <div class="text-center mt-8 space-y-3">
+        <p class="text-sm italic">
+          IF YOU DONE ALL PROCESS CLICK ON
+        </p>
+
+        <button class="bg-blue-700 text-white px-10 py-2 rounded hover:bg-blue-800">
+         <a href=""> download ticket</a>
+        </button>
+      </div>
+<button class="bg-blue-500 w-48 p-4 rounded">
+    <a href="third page.html" class="text-white text-transform capitalize">continue as Admin</a>
+</button>
+    </div>
+
+  </div>
+
+</body>
+</html>
